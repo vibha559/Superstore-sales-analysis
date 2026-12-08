@@ -10,13 +10,13 @@ Created a Superstore Sales Dashboard to analyze sales performance and present ke
 
 Tools Used
 
-- Microsoft Excel
+- Microsoft Excel 2016
 - Pivot Tables
 - Charts
 - Data Visualization
 
 Dashboard Preview
 
-"Superstore Sales Dashboard" (Dashboard%20image.jpg)
+"Superstore Sales Dashboard" 
 
 Project Type: Beginner Excel Analytics Project
