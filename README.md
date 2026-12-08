@@ -16,6 +16,7 @@ Tools Used
 - Data Visualization
 
 Dashboard Preview
+![Superstore Sales Dashboard](Dashboard%20image.jpg)
 
 "Superstore Sales Dashboard" 
 
